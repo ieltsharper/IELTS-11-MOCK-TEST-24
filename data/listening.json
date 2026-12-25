@@ -1,0 +1,258 @@
+{
+ "parts": [
+  {
+   "n": 1,
+   "title": "",
+   "audio": "audio/part1.mp3",
+   "groups": [
+    {
+     "type": "html",
+     "from": 1,
+     "to": 10,
+     "head": "Questions 1–10",
+     "instr": [
+      "Complete the form below.",
+      "Write <strong>NO MORE THAN TWO WORDS AND/OR A NUMBER</strong> for each answer."
+     ],
+     "html": "<p class=\"n-title\"><strong>Fearnley Sports Center</strong></p><p class=\"n-h\"><strong>Lifeguard Application Form</strong></p><p class=\"n-h\"><strong>Personal details</strong></p><ul><li>Name: Peter Smith</li><li>Home address: 130 South Main Street, Lake [[1]]</li><li>Contact number: [[2]] (cell phone)</li></ul><p class=\"n-h\"><strong>Present occupation</strong></p><ul><li>has temporary job as a part-time [[3]]</li><li>is studying PE</li><li>wants to be a high school [[4]] coach</li></ul><p class=\"n-h\"><strong>Qualifications</strong></p><ul><li>Already holds: water safety certificate</li><li>Certificate expires in: [[5]]</li></ul><p class=\"n-h\"><strong>Relevant work experience</strong></p><ul><li>Lifeguard at: the [[6]] in Fearnley</li><li>Additional relevant skills: [[7]]</li></ul><p class=\"n-h\"><strong>Other information: is happy to</strong></p><ul><li>work on [[8]] mornings</li><li>start at [[9]] o’clock</li></ul><p>How did the applicant find out about this job? on the [[10]]</p>"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "",
+   "audio": "audio/part2.mp3",
+   "groups": [
+    {
+     "type": "mcq",
+     "from": 11,
+     "to": 16,
+     "head": "Questions 11–16",
+     "instr": [
+      "Choose the correct letter, <strong>A</strong>, <strong>B</strong> or <strong>C</strong>."
+     ],
+     "items": [
+      {
+       "n": 11,
+       "q": "Arthur feels that when starting a business, mistakes should be",
+       "options": {
+        "A": "seen as an opportunity to learn.",
+        "B": "predicted and minimised.",
+        "C": "avoided at all costs."
+       }
+      },
+      {
+       "n": 12,
+       "q": "Recent American studies found that confidence will",
+       "options": {
+        "A": "sometimes reduce people's chances of success.",
+        "B": "be increased by reading self-help books.",
+        "C": "ensure good results on business courses."
+       }
+      },
+      {
+       "n": 13,
+       "q": "The American studies recommended that new entrepreneurs",
+       "options": {
+        "A": "listen to their colleagues' advice.",
+        "B": "get professional help when things go wrong.",
+        "C": "remain concentrated on their aims."
+       }
+      },
+      {
+       "n": 14,
+       "q": "What does Arthur say about his own experience of marketing?",
+       "options": {
+        "A": "He relied on what he already knew.",
+        "B": "He hired an expert to take care of it.",
+        "C": "He realised its importance too late."
+       }
+      },
+      {
+       "n": 15,
+       "q": "What does Arthur think is an important quality shared by good leaders?",
+       "options": {
+        "A": "They are ambitious for their company.",
+        "B": "They can deal with difficult people.",
+        "C": "They earn the respect of their workforce."
+       }
+      },
+      {
+       "n": 16,
+       "q": "What does Arthur say about taking risks?",
+       "options": {
+        "A": "He advises being cautious.",
+        "B": "He favours a long-term view.",
+        "C": "He believes it is financially advantageous."
+       }
+      }
+     ],
+     "title": "Becoming a millionaire"
+    },
+    {
+     "type": "multi",
+     "from": 17,
+     "to": 18,
+     "head": "Questions 17 and 18",
+     "instr": [
+      "Choose <strong>TWO</strong> letters, <strong>A–E</strong>."
+     ],
+     "prompt": "Which TWO things does Arthur say people should focus on when developing their business idea?",
+     "options": {
+      "A": "making sure the idea is original",
+      "B": "offering a better deal than competitors",
+      "C": "being committed to it",
+      "D": "paying attention to detail",
+      "E": "fixing realistic prices"
+     }
+    },
+    {
+     "type": "multi",
+     "from": 19,
+     "to": 20,
+     "head": "Questions 19 and 20",
+     "instr": [
+      "Choose <strong>TWO</strong> letters, <strong>A–E</strong>."
+     ],
+     "prompt": "Which TWO things does Arthur say helped him get his business started?",
+     "options": {
+      "A": "family support",
+      "B": "getting a loan from a bank",
+      "C": "good business advice",
+      "D": "a favourable economic climate",
+      "E": "an effective approach to business"
+     }
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "",
+   "audio": "audio/part3.mp3",
+   "groups": [
+    {
+     "type": "mcq",
+     "from": 21,
+     "to": 26,
+     "head": "Questions 21–26",
+     "instr": [
+      "Choose the correct letter, <strong>A</strong>, <strong>B</strong> or <strong>C</strong>."
+     ],
+     "items": [
+      {
+       "n": 21,
+       "q": "Gina chose to study performance arts at this university because the course",
+       "options": {
+        "A": "has a very good reputation.",
+        "B": "has links with various theatres.",
+        "C": "has an international flavour."
+       }
+      },
+      {
+       "n": 22,
+       "q": "Which of the options they chose have Gina and Charlie both found useful?",
+       "options": {
+        "A": "Movement Analysis",
+        "B": "Dance and Drama",
+        "C": "The Body in Dance"
+       }
+      },
+      {
+       "n": 23,
+       "q": "What did Charlie do during his work experience?",
+       "options": {
+        "A": "He worked in a costume department.",
+        "B": "He performed with a ballet company.",
+        "C": "He helped out at a dance school for children."
+       }
+      },
+      {
+       "n": 24,
+       "q": "What does Gina say she learnt from her work experience?",
+       "options": {
+        "A": "how to organise her time better",
+        "B": "how to work better in a team",
+        "C": "how to cope when under pressure"
+       }
+      },
+      {
+       "n": 25,
+       "q": "What does Charlie say about his dissertation topic?",
+       "options": {
+        "A": "He wanted it to be different from those of other students.",
+        "B": "He had already done an assignment in this area.",
+        "C": "He was inspired to choose it by a performance he saw."
+       }
+      },
+      {
+       "n": 26,
+       "q": "Which aspect of writing a dissertation is Gina worried about?",
+       "options": {
+        "A": "finding enough to say",
+        "B": "doing the background reading",
+        "C": "presenting it in an appropriate way"
+       }
+      }
+     ],
+     "title": "Feedback on second year of Performance Arts Course"
+    },
+    {
+     "type": "box",
+     "from": 27,
+     "to": 30,
+     "head": "Questions 27–30",
+     "instr": [
+      "What do the students say about each of the following types of careers in performance arts?",
+      "Choose <strong>FOUR</strong> correct answers, <strong>A–F</strong>, next to Questions 27–30."
+     ],
+     "boxTitle": "Comments",
+     "options": {
+      "A": "The pay can be low.",
+      "B": "There is a lot of competition.",
+      "C": "An additional qualification is required.",
+      "D": "Good communication skills are required.",
+      "E": "People with experience feel very positive about it.",
+      "F": "It is a relatively unpopular choice."
+     },
+     "after": false,
+     "items": [
+      {
+       "n": 27,
+       "t": "Performance"
+      },
+      {
+       "n": 28,
+       "t": "Education"
+      },
+      {
+       "n": 29,
+       "t": "Theatre management"
+      },
+      {
+       "n": 30,
+       "t": "Marketing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "",
+   "audio": "audio/part4.mp3",
+   "groups": [
+    {
+     "type": "html",
+     "from": 31,
+     "to": 40,
+     "head": "Questions 31–40",
+     "instr": [
+      "Complete the notes below.",
+      "Write <strong>ONE WORD ONLY</strong> for each answer."
+     ],
+     "html": "<p class=\"n-title\"><strong>Sea lion tracking study (Western Australia)</strong></p><p class=\"n-h\"><strong>Reason for the study</strong></p><ul><li>The Australian sea lion is an endangered species.</li><li>Until 1892, numbers were affected by hunting.</li><li>Sea lions are now affected by nets used to control [[31]]</li></ul><p class=\"n-h\"><strong>Animal tracking systems</strong></p><ul><li>Considerations when choosing a tracking method include [[32]] and ease of use.</li><li>Plastic tags: the animal must be easy to [[33]]</li><li>GPS tracking will not work in the [[34]]</li><li>In isolated regions, some animals are tracked by [[35]] (e.g. the polar bear)</li><li>Some animals are identified by markings (e.g. the dolphin is identified by its scars).</li></ul><p class=\"n-h\"><strong>Challenges of tracking sea lions</strong></p><ul><li>Perth study: the sea lions lost their tags. (They rubbed against [[36]] to remove them.)</li><li>Californian researchers used [[37]] to identify sea lions. (This was unreliable due to regular loss of fur.)</li></ul><p class=\"n-h\"><strong>Our study</strong></p><p>Aims:</p><ul><li>to find out if sea lions’ whiskers can be used to identify them</li><li>to create a [[38]] to use as a guide</li></ul><p>Methods:</p><ul><li>contacting [[39]] in Australia for photographs</li><li>asking the [[40]] to get involved</li></ul>"
+    }
+   ]
+  }
+ ]
+}
