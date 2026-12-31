@@ -262,3 +262,8 @@ body.teacher .pg-count { display: none; }
   .q-group:has(> .plan-fig) > .plan-fig > .plan-img[src*="led-diagrams"] { max-height: max(600px, calc(100vh - 230px)); }
   .q-group:has(> .plan-fig) .diagram-gaps { grid-template-columns: minmax(0, 1fr); }
 }
+
+.qtable .n-title { margin: 0; }
+.qtable .n-h { margin-top: 0; }
+.content .qtable th { background: var(--brand-soft); }
+.content .qtable th, .content .qtable td { border-color: #a8a29e; }
